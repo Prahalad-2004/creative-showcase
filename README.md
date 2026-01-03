@@ -1,3 +1,7 @@
+
+# Live application link: https://creative-showcase-image.onrender.com
+
+
 # Creative Showcase 🎨
 
 A full-stack web application for artists to upload and showcase their digital memories and artwork. Built with React (frontend) and Node.js/Express (backend) with MongoDB for data storage.
